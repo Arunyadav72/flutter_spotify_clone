@@ -1,0 +1,25 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "spotify-clone-3f7a2",
+          "appId": "1:534907161672:android:74bf4d1e9f081263361c7d",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "spotify-clone-3f7a2",
+          "configurations": {
+            "android": "1:534907161672:android:74bf4d1e9f081263361c7d",
+            "ios": "1:534907161672:ios:56c2adf181540747361c7d",
+            "macos": "1:534907161672:ios:56c2adf181540747361c7d",
+            "web": "1:534907161672:web:2f98773bad006bef361c7d",
+            "windows": "1:534907161672:web:285fc60022c4fff6361c7d"
+          }
+        }
+      }
+    }
+  }
+}
